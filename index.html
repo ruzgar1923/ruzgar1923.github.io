@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rüzgar Vatansever — High School Researcher &amp; Engineer</title>
+  <meta name="description" content="Academic & Engineering Portfolio of Rüzgar Vatansever: Neuromorphic AI, LLM Compression, In-Pipe Micro-Hydropower, and Planetary Robotics." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+      --border: #1e293b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 980px; margin: 0 auto; padding: 48px 20px 80px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      margin-bottom: 36px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent-2);
+      background: rgba(52, 211, 153, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 2.35rem; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .subtitle { color: var(--muted); font-size: 1.02rem; margin-bottom: 16px; }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: var(--surface);
+      border: 1px solid var(--surface-2);
+      color: var(--text);
+      font-size: 0.88rem;
+      font-weight: 500;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .pill:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
+    section { margin-bottom: 42px; }
+    h2 {
+      font-size: 1.25rem;
+      letter-spacing: 0.01em;
+      margin-bottom: 16px;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+    .interests { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag {
+      font-size: 0.84rem;
+      padding: 5px 12px;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--surface-2);
+      color: var(--muted);
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--surface-2);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card h3 { font-size: 1.04rem; line-height: 1.35; }
+    .role-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent);
+    }
+    .role-tag.team {
+      background: rgba(168, 85, 247, 0.14);
+      color: #c084fc;
+    }
+    .card p { color: var(--muted); font-size: 0.9rem; }
+    .metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+    .metric {
+      font-size: 0.78rem;
+      padding: 3px 8px;
+      border-radius: 5px;
+      background: var(--bg);
+      border: 1px solid var(--surface-2);
+      color: var(--accent-2);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .list-box {
+      background: var(--surface);
+      border: 1px solid var(--surface-2);
+      border-radius: 12px;
+      padding: 8px 20px;
+    }
+    .list-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    .list-row:last-child { border-bottom: none; }
+    .list-row span.status { color: var(--muted); font-size: 0.82rem; white-space: nowrap; }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.84rem;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.85rem; }
+      .list-row { flex-direction: column; gap: 4px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">11th-Grade Researcher • Gebze, Kocaeli, Türkiye</div>
+      <h1>Rüzgar Vatansever</h1>
+      <p class="subtitle">
+        Şehit Öğretmen Necmeddin Kuyucu Anatolian High School • Exploring Aerospace Engineering, Neuromorphic AI, LLM Compression &amp; Renewable Energy
+      </p>
+      <div class="links">
+        <a class="pill" href="mailto:rzvatansevertr@gmail.com">Email</a>
+        <a class="pill" href="https://orcid.org/0009-0004-9477-8422" target="_blank" rel="noopener">ORCID: 0009-0004-9477-8422</a>
+        <a class="pill" href="https://github.com/ruzgar1923" target="_blank" rel="noopener">GitHub: ruzgar1923</a>
+        <a class="pill" href="https://scholar.google.com/citations?user=iqSiuPwAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+        <a class="pill" href="https://doi.org/10.5281/zenodo.24375969" target="_blank" rel="noopener">Zenodo DOI</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Academic Interests</h2>
+      <div class="interests">
+        <span class="tag">Aerospace Engineering</span>
+        <span class="tag">Computer Science</span>
+        <span class="tag">Electrical &amp; Electronics Engineering</span>
+        <span class="tag">Neuromorphic Computing</span>
+        <span class="tag">Renewable Energy</span>
+        <span class="tag">Robotics &amp; Autonomy</span>
+        <span class="tag">Planetary Exploration</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research &amp; Publications</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-top">
+            <h3>ConnectomeAI: <em>Drosophila</em> Connectome vs. Dense-ANN &amp; Bio-SNN</h3>
+            <span class="role-tag">Individual</span>
+          </div>
+          <p>
+            Benchmarked a 98.5%-sparse, Dale-constrained Bio-SNN against matched sparse and dense ANNs in turbulent and Lagrangian odor-filament plume tracking. Evaluated ES, filtered spike-rate Ridge, online FORCE (RLS), and surrogate-gradient BPTT readouts.
+          </p>
+          <div class="metrics">
+            <span class="metric">90.0% arrival @ 0.335 uJ (Surrogate BPTT)</span>
+            <span class="metric">85.0% @ 0.428 uJ (FORCE)</span>
+            <span class="metric">DOI: 10.5281/zenodo.24375969</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>ConnectomePrune &amp; ConnectomeSculptor (LLM Pruning)</h3>
+            <span class="role-tag">Individual</span>
+          </div>
+          <p>
+            Structure-preserving attention-hub protection with shard-by-shard pruning (&lt;3.5 GB RAM) across 135M–3B compact language models, comparing unstructured 40–50% sparsity against equal-budget 2:4 N:M hybrid patterns.
+          </p>
+          <div class="metrics">
+            <span class="metric">LLaMA-3.2-1B: 27.1% pruned in 29s</span>
+            <span class="metric">Qwen2.5-1.5B: 27.96% in 42.1s</span>
+            <span class="metric">SmolLM-135M: 25.63%</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Dynamic In-Pipe Micro-Hydro Energy Recovery (PAT)</h3>
+            <span class="role-tag">First Author</span>
+          </div>
+          <p>
+            Authored a 21-page manuscript (<em>Theoretical and Mathematical Approach to Micro-Hydroelectric Energy Generation Model Based on Potential Energy in Urban Water Infrastructure Systems</em>), built an early ~40×110 cm brushless-motor hardware testbed (~25–30 W hand-test; mentored by Prof. Dr. Mustafa Öztürk), and modeled 24-hour diurnal PAT energy recovery under Doç. Dr. Melih Çalamak's technical guidance (target: IEEE SusTech 2027).
+          </p>
+          <div class="metrics">
+            <span class="metric">434.69 kWh/day (18.11 kW mean)</span>
+            <span class="metric">74.41 t CO2-eq/yr</span>
+            <span class="metric">21p Manuscript + IEEE 2p Draft</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Competitions &amp; Engineering Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-top">
+            <h3>ARES — Astronaut Route &amp; Exploration System</h3>
+            <span class="role-tag team">Team Leader</span>
+          </div>
+          <p>
+            Led Team <em>The Liminal</em> to <strong>6th Place (Top-10 Finalist)</strong> among 50+ teams at NASA Space Apps Challenge 2026 (Advisor: Volkan Türker). 3D Martian pathfinding using NASA MOLA, CRISM, THEMIS, Bekker terramechanics, and A* crater avoidance (&ge;20° slope). Adapted for TÜBİTAK 4006-A.
+          </p>
+          <div class="metrics">
+            <span class="metric">React 19 + TypeScript + Three.js</span>
+            <span class="metric">TÜBİTAK 4006-A</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>FRC Team 11095 Flying Cats</h3>
+            <span class="role-tag team">Team • Software</span>
+          </div>
+          <p>
+            Java software subgroup member (six-wheel drivetrain) during rookie season at 2026 Bosphorus Regional: 16th overall, 3rd in playoffs, and <strong>Team Spirit Award</strong>.
+          </p>
+          <div class="metrics">
+            <span class="metric">Java</span>
+            <span class="metric">Team Spirit Award 2026</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>KODELİG 2026 &amp; School Rover Team</h3>
+            <span class="role-tag team">Team Finalist</span>
+          </div>
+          <p>
+            Competed in KODELİG 2026 Line-Follower and <em>Hedefi Bul</em> (autonomous PLA-targeting vehicle; <strong>7th place</strong> team result). Also involved with School Rover Team (PCB &amp; electronics planned; team placed 7th at International METU Rover Competition).
+          </p>
+          <div class="metrics">
+            <span class="metric">Autonomous Targeting</span>
+            <span class="metric">Line-Following</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Orbital Playground &amp; Global Project Center</h3>
+            <span class="role-tag">Individual</span>
+          </div>
+          <p>
+            Built <strong>Orbital Playground</strong>, a browser-based 2D Newtonian Earth-Moon-Sun orbital mechanics simulator (React, TypeScript, Canvas), and <strong>Global Project Center</strong>, a modular web platform with theme/settings architecture.
+          </p>
+          <div class="metrics">
+            <span class="metric">React + TypeScript + Canvas</span>
+            <span class="metric">Web Architecture</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>International Computer Science Competition (ICSC) 2026</h3>
+            <span class="role-tag">Individual</span>
+          </div>
+          <p>
+            Passed the Qualification Round (Junior group, qualified for Pre-Final Round) and received a <strong>Special Honour</strong> for submitting code that passed all test cases (Verify-ID: <code>QR-2026-10380856A534</code>).
+          </p>
+          <div class="metrics">
+            <span class="metric">Qualification Passed</span>
+            <span class="metric">Special Honour (All Test Cases)</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Medicine Compartment Reminder Watch</h3>
+            <span class="role-tag">Individual</span>
+          </div>
+          <p>
+            Embedded systems healthcare reminder prototype developed for TÜBİTAK 4006.
+          </p>
+          <div class="metrics">
+            <span class="metric">Embedded Systems</span>
+            <span class="metric">TÜBİTAK 4006</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>TEKNOFEST &amp; Regional Robotics Marathons</h3>
+            <span class="role-tag team">Team Participant</span>
+          </div>
+          <p>
+            Participated in TEKNOFEST 2023 (<em>Akıllı Ulaşım</em>), TEKNOFEST 2025 (<em>Sosyal İnovasyon</em>), TEKNOFEST 2026 (<em>Savaşan İHA Module X</em> submission), Kelebek Robot Olimpiyatları (24-hr Line Follower), SUBÜ ROBOTEK (<em>Tasarla Geliştir</em>), GTÜ <em>Gel Tasarla Geliştir</em> (KelebekRO), Samsung Solve for Tomorrow (<em>OMEGA</em>, sustainability), and Deneyap Makeathon.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Internships, Education &amp; Training</h2>
+      <div class="list-box">
+        <div class="list-row">
+          <div><strong>Gebze Technical University (GTÜ)</strong> — Aerospace Engineering High School Internship</div>
+          <span class="status">Completed</span>
+        </div>
+        <div class="list-row">
+          <div><strong>Şehit Öğretmen Necmeddin Kuyucu Anatolian High School</strong> (Gebze, Kocaeli)</div>
+          <span class="status">11th Grade (In Progress)</span>
+        </div>
+        <div class="list-row">
+          <div><strong>BİLSEM</strong> — Information Technologies (started 3rd grade; project stage)</div>
+          <span class="status">In Progress</span>
+        </div>
+        <div class="list-row">
+          <div><strong>41 Genç</strong> — Selected student participant</div>
+          <span class="status">In Progress</span>
+        </div>
+        <div class="list-row">
+          <div><strong>Milli Teknoloji Atölyeleri (MTA)</strong> — 3-week technical training</div>
+          <span class="status">Completed</span>
+        </div>
+        <div class="list-row">
+          <div><strong>Deneyap Türkiye</strong> — 11 courses (Design &amp; Mfg, AI, Cybersecurity, Mobile App Dev)</div>
+          <span class="status">Completed</span>
+        </div>
+        <div class="list-row">
+          <div><strong>42 Kocaeli — Discovery Piscine</strong> (short-term introductory bootcamp)</div>
+          <span class="status">Participant</span>
+        </div>
+        <div class="list-row">
+          <div><strong>BTK Akademi</strong> — Artificial Intelligence Ethics Certificate</div>
+          <span class="status">Completed</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Rüzgar Vatansever • Verified Public Portfolio (December 2026) • Individual research and team achievements are explicitly distinguished.
+    </footer>
+  </div>
+</body>
+</html>
