@@ -3,9 +3,44 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | OrbitCraft 3D</title>
+    <title>OrbitCraft 3D | Planetary Ballistics &amp; Vector Lab</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #070b14 !important;
+        color: #e2e8f0;
+        overflow: hidden;
+      }
+      #unity-container.unity-desktop {
+        position: fixed !important;
+        inset: 0 !important;
+        left: 0 !important;
+        top: 0 !important;
+        transform: none !important;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: #070b14;
+      }
+      #unity-canvas {
+        width: min(96vw, calc(90vh * 16 / 9)) !important;
+        height: min(90vh, calc(96vw * 9 / 16)) !important;
+        border-radius: 10px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+      }
+      #unity-footer {
+        width: min(96vw, calc(90vh * 16 / 9)) !important;
+        background: transparent !important;
+        color: #94a3b8 !important;
+      }
+      #unity-build-title {
+        color: #e2e8f0 !important;
+      }
+    </style>
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
