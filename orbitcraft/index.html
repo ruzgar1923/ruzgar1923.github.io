@@ -3,13 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>OrbitCraft 3D | Planetary Ballistics & Vector Lab</title>
+    <title>Unity Web Player | OrbitCraft 3D</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-    <style>
-      html, body { background: #070b14; margin: 0; padding: 0; overflow: hidden; }
-      #unity-build-title { color: #e2e8f0; font-family: "Segoe UI", sans-serif; font-weight: 600; }
-    </style>
   </head>
   <body>
     <div id="unity-container" class="unity-desktop">
@@ -65,7 +61,7 @@
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Ruzgar Vatansever",
         productName: "OrbitCraft 3D",
-        productVersion: "0.4",
+        productVersion: "0.5",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -107,9 +103,9 @@
 
 
       } else {
-        // Desktop style: Responsive 16:9 viewport fit + fullscreen button:
-        canvas.style.width = "min(94vw, calc(86vh * 16 / 9))";
-        canvas.style.height = "min(86vh, calc(94vw * 9 / 16))";
+        // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
+        canvas.style.width = "1280px";
+        canvas.style.height = "720px";
       }
 
       document.querySelector("#unity-loading-bar").style.display = "block";
